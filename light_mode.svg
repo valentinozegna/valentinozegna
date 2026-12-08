@@ -18,8 +18,8 @@
 <text x="490" y="140" xml:space="preserve"><tspan fill="#0369a1">─ GitHub Stats </tspan><tspan fill="#c7cedb">───────────────────────────────</tspan></text>
 <text x="490" y="161" xml:space="preserve"><tspan fill="#6d28d9">Repos: </tspan><tspan fill="#c7cedb">.................................... </tspan><tspan fill="#1e293b">13</tspan></text>
 <text x="490" y="182" xml:space="preserve"><tspan fill="#6d28d9">Contributed: </tspan><tspan fill="#c7cedb">.............................. </tspan><tspan fill="#1e293b">10</tspan></text>
-<text x="490" y="203" xml:space="preserve"><tspan fill="#6d28d9">Commits: </tspan><tspan fill="#c7cedb">............................... </tspan><tspan fill="#1e293b">9,290</tspan></text>
-<text x="490" y="245" xml:space="preserve"><tspan fill="#6d28d9">Lines of Code: </tspan><tspan fill="#c7cedb">..................... </tspan><tspan fill="#1e293b">1,090,868</tspan></text>
-<text x="490" y="266" xml:space="preserve"><tspan fill="#6d28d9">Lines.Added: </tspan><tspan fill="#c7cedb">..................... </tspan><tspan fill="#15803d">1,271,881++</tspan></text>
-<text x="490" y="287" xml:space="preserve"><tspan fill="#6d28d9">Lines.Deleted: </tspan><tspan fill="#c7cedb">..................... </tspan><tspan fill="#be123c">181,013--</tspan></text>
+<text x="490" y="203" xml:space="preserve"><tspan fill="#6d28d9">Commits: </tspan><tspan fill="#c7cedb">............................... </tspan><tspan fill="#1e293b">9,412</tspan></text>
+<text x="490" y="245" xml:space="preserve"><tspan fill="#6d28d9">Lines of Code: </tspan><tspan fill="#c7cedb">....................... </tspan><tspan fill="#1e293b">846,363</tspan></text>
+<text x="490" y="266" xml:space="preserve"><tspan fill="#6d28d9">Lines.Added: </tspan><tspan fill="#c7cedb">....................... </tspan><tspan fill="#15803d">997,527++</tspan></text>
+<text x="490" y="287" xml:space="preserve"><tspan fill="#6d28d9">Lines.Deleted: </tspan><tspan fill="#c7cedb">..................... </tspan><tspan fill="#be123c">151,164--</tspan></text>
 </svg>
